@@ -185,19 +185,6 @@ body {
     color: var(--charcoal);
     border-color: var(--gold);
 }
-
-#bee-model {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 50;
-    pointer-events: none;
-    transition: transform 0.3s var(--ease-out-quart);
-    --poster-color: transparent;
-}
-
 .home {
     position: relative;
     min-height: 100vh;
@@ -618,7 +605,6 @@ body {
     display: flex;
     gap: 1rem;
 }
-
 .social-link {
     display: flex;
     align-items: center;
